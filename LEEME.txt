@@ -1,0 +1,6 @@
+COURIER CONTROL - VERSION INICIAL DEMOSTRATIVA
+
+Incluye origen/destino, paradas múltiples, espera de 6 o 10 minutos, distancia ingresada manualmente, tarifa editable, cálculo del cobro, historial local, exportación CSV y mapa Google Maps de demostración centrado en Lima.
+
+No incluye GPS, seguimiento, cálculo de ruta ni navegación. El mapa es únicamente ilustrativo.
+Los datos se guardan en el navegador del dispositivo. Para instalar como PWA, subir esta carpeta a un alojamiento HTTPS, abrir la dirección en Chrome Android y elegir menú > Instalar aplicación o Agregar a pantalla de inicio.
